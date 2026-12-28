@@ -1,0 +1,25 @@
+# 빌드 결과물
+*.exe
+*.obj
+*.o
+*.out
+*.ilk
+*.pdb
+build/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 에디터·OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 개인정보가 들어 있을 수 있는 문서
+*.docx
+*.pptx
+*.hwp
+*.pdf
