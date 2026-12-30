@@ -34,7 +34,7 @@ flowchart LR
 
 **1. 위험도 비용**: 칸에 들어가는 비용에 지형 위험도 `R`과 벽 거리 비용 `C_obs`를 더합니다.
 
-```python
+```
 w(u, v) = 1 + α · R(v) + β · C_obs(v)
 ```
 
@@ -47,14 +47,14 @@ gcc -O2 -o poa_final src/poa_final.c -lm
 ./poa_final
 ```
 
-실행할 때마다 새 40×40 지도를 만들고 경로, 비용, 확장 노드 수, 탐색 시간을 출력합니다. 지도 크기와 가중치는 `src/poa_final.c` 위쪽의 `#define`에서 바꿀 수 있습니다. Windows에서 한글이 깨지면 먼저 `chcp 65001`을 실행하세요.
+실행할 때마다 새 40×40 지도를 만들고 경로, 비용, 확장 노드 수, 탐색 시간을 출력합니다. 지도 크기와 가중치는 `src/poa_final.c` 위쪽의 `#define`에서 바꿀 수 있습니다.
 
 ## 폴더 구조
 
 ```
-src/       최종 코드, 기준 A*, 실험과 검증 코드
-results/   실험 결과 CSV와 그래프
-maps/      지도와 경로 예시
+src/       POA 코드, A* 코드, 실험과 검증 코드
+results/   실험 결과 CSV & 그래프
+maps/      지도와 경로 example
 docs/      실험 상세
 ```
 
