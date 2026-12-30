@@ -55,7 +55,7 @@ gcc -O2 -o poa_final src/poa_final.c -lm
 src/       POA 코드, A* 코드, 실험과 검증 코드
 results/   실험 결과 CSV & 그래프
 maps/      지도와 경로 example
-docs/      실험 상세
+docs/      알고리즘(flow chart)
 ```
 
 ## 한계
